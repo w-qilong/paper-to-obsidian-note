@@ -26,6 +26,7 @@ Produce source-grounded, connected Obsidian notes for research papers. Use the i
 
 For every paper that proposes or modifies a deep-learning model, include all source-supported items below:
 
+- **Depth-first method explanation:** Prioritize completeness over brevity. Explain the complete forward path in execution order, including every named stage, branch, feature fusion, normalization, residual path, sampling operation, prediction head, and post-processing step. For each nontrivial operation, give its inputs, outputs, tensor shapes, equation or pseudocode when available, design motivation, and relation to adjacent stages. Do not replace the method section with a high-level summary when the paper provides finer detail.
 - **Architecture overview:** trace input, token/feature transforms, backbone, fusion, heads, and outputs. Use a compact Mermaid flowchart only when it clarifies the flow.
 - **Tensor-level description:** give shapes and symbols for input, intermediate features, and output. Define notation before using it, for example $x\in\mathbb{R}^{B\times C\times H\times W}$.
 - **Core modules:** explain purpose, mechanism, equations, and how each module differs from a baseline.
