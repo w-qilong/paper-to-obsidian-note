@@ -1,0 +1,1 @@
+# paper-to-obsidian-note
